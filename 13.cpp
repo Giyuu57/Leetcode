@@ -1,3 +1,6 @@
+#include <bits/stdc++.h>
+using namespace std;
+
 class Solution {
 public:
     int romanToInt(string s) {
@@ -24,3 +27,17 @@ public:
         return ans;
     }
 };
+
+int main() {
+    Solution obj;
+
+    string s;
+    cout << "Enter Roman numeral: ";
+    cin >> s;
+
+    int result = obj.romanToInt(s);
+
+    cout << "Integer value: " << result << endl;
+
+    return 0;
+}
